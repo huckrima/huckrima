@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/huckrima"><img src="./assets/sigil.svg" width="100%" alt="Animiertes geometrisches Siegel mit langsam rotierenden Ringen und kreisendem Lichtpunkt" /></a>
+  <a href="https://github.com/huckrima"><img src="./assets/sigil.svg?v=2" width="100%" alt="Animiertes geometrisches Siegel mit langsam rotierenden Ringen und kreisendem Lichtpunkt" /></a>
 </p>
 
 <p align="center">

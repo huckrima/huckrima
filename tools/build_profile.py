@@ -84,7 +84,7 @@ for name,label,num,icon in icons:
     (ASSETS/f'{name}.svg').write_text(svg(380,176,label,body))
 
 readme='''<p align="center">
-  <a href="https://github.com/huckrima"><img src="./assets/sigil.svg" width="100%" alt="Animiertes geometrisches Siegel mit langsam rotierenden Ringen und kreisendem Lichtpunkt" /></a>
+  <a href="https://github.com/huckrima"><img src="./assets/sigil.svg?v=2" width="100%" alt="Animiertes geometrisches Siegel mit langsam rotierenden Ringen und kreisendem Lichtpunkt" /></a>
 </p>
 
 <p align="center">

@@ -17,7 +17,7 @@ def poly(r, n, start=-90, step=1):
 
 def svg(width, height, title, body, css=''):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
-<title id="title">{escape(title)}</title><desc id="desc">Eigenständige geometrische Illustration für Markus' GitHub-Profil.</desc>
+<title id="title">{escape(title)}</title><desc id="desc">Geometrische Illustration für das persönliche GitHub-Profil.</desc>
 <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#18403f" stroke-width=".5" opacity=".55"/></pattern>
 <radialGradient id="halo"><stop stop-color="#1b6960" stop-opacity=".32"/><stop offset="1" stop-color="#071416" stop-opacity="0"/></radialGradient></defs>
 <style>text{{fill:{PAPER}}}.mono{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}}.fine{{fill:none;stroke:{CYAN};stroke-width:1}}{css}
@@ -45,13 +45,10 @@ hero = f'''
 <ellipse cx="841" cy="315" rx="380" ry="315" fill="url(#halo)"/>
 <g fill="none" stroke="#326561" stroke-width=".8"><path d="M32 65H1168M32 559H1168"/><path d="M32 40V65H57M1143 65H1168V40M32 584V559H57M1143 559H1168V584" stroke="{CYAN}"/></g>
 <g transform="translate(53 39)" fill="none" stroke="{PAPER}"><path d="M0-14L14 0L0 14L-14 0Z"/><circle r="9"/><path d="M0-19V19M-19 0H19" stroke="{CYAN}"/></g>
-<text x="80" y="44" class="mono" font-size="12" letter-spacing="3">HUCKRIMA</text>
 <text x="1147" y="44" text-anchor="end" class="mono" font-size="10" letter-spacing="2" opacity=".55">GITHUB / PERSONAL</text>
-<text x="65" y="167" class="mono" font-size="12" letter-spacing="3" opacity=".6">@huckrima</text>
 <path d="M65 190H112" stroke="{GOLD}" stroke-width="2"/>
-<text x="55" y="300" font-family="Georgia,Times New Roman,serif" font-size="100" letter-spacing="4">MARKUS<tspan fill="{CYAN}">.</tspan></text>
+<text x="55" y="300" font-family="Georgia,Times New Roman,serif" font-size="96" letter-spacing="2">huckrima<tspan fill="{CYAN}">.</tspan></text>
 <g transform="translate(68 347)" fill="none" stroke="{CYAN}" stroke-width="1" opacity=".6"><path d="M0 12L12 0L24 12L12 24ZM47 0L61 24H33ZM85 0V24M73 12H97"/><circle cx="128" cy="12" r="12"/><path d="M116 12H140M128 0V24"/><path d="M164 0L180 12L164 24L148 12Z"/><circle cx="164" cy="12" r="5"/></g>
-<text x="65" y="466" class="mono" font-size="11" fill="{GOLD}" letter-spacing="3">4D 41 52 4B 55 53</text>
 <path d="M65 490H440" stroke="#326561" stroke-width=".7"/>
 <g transform="translate(841 312)" fill="none" stroke-width=".8">
  <circle r="263" stroke="{CYAN}" stroke-dasharray="1 6" opacity=".65"/>
@@ -66,11 +63,10 @@ hero = f'''
  <g class="orbit"><circle cx="263" r="4" fill="{CYAN}" stroke="none"/><circle cy="-185" r="3" fill="{GOLD}" stroke="none"/></g>
  {medallions}
 </g>
-<text x="53" y="593" class="mono" font-size="10" letter-spacing="2" opacity=".45">01001101 · 01001000</text>
 <g transform="translate(1087 588)" stroke="{CYAN}" stroke-width="2" opacity=".6"><path d="M0-3V3M6-7V7M12-11V11M18-5V5M24-8V8M30-2V2"/></g>
 '''
 css='''@keyframes spin{to{transform:rotate(360deg)}}@keyframes counter{to{transform:rotate(-360deg)}}@keyframes pulse{50%{opacity:.35}}.outer{animation:spin 180s linear infinite}.inner{animation:counter 120s linear infinite}.orbit{animation:spin 28s linear infinite}.pulse{animation:pulse 5s ease-in-out infinite}'''
-(ASSETS/'sigil.svg').write_text(svg(1200,620,'Markus · huckrima — animiertes geometrisches Siegel',hero,css))
+(ASSETS/'sigil.svg').write_text(svg(1200,620,'Animiertes geometrisches Siegel',hero,css))
 
 icons = [
  ('repositories','REPOSITORIES','01', '<path d="M-13-14L-30 0L-13 14M13-14L30 0L13 14M6-25L-6 25"/>'),
@@ -87,14 +83,8 @@ for name,label,num,icon in icons:
 '''
     (ASSETS/f'{name}.svg').write_text(svg(380,176,label,body))
 
-footer='''<path d="M25 35H465M735 35H1175" stroke="#326561"/>
-<g transform="translate(600 35)" fill="none" stroke="#d2ab6f"><path d="M0-16L16 0L0 16L-16 0Z"/><circle r="8"/><path d="M-26 0H26M0-26V26" stroke="#5de2d4"/></g>
-<text x="25" y="70" class="mono" font-size="11" letter-spacing="2" opacity=".55">&gt; ZNEXHF_</text>
-<text x="1175" y="70" class="mono" font-size="10" text-anchor="end" letter-spacing="2" opacity=".55">ROT / 13</text>'''
-(ASSETS/'cipher.svg').write_text(svg(1200,96,'Versteckte Nachricht: ZNEXHF — ROT13',footer))
-
 readme='''<p align="center">
-  <img src="./assets/sigil.svg" width="100%" alt="Markus · @huckrima — leuchtendes geometrisches Siegel mit langsam rotierenden Ringen und kreisendem Lichtpunkt" />
+  <a href="https://github.com/huckrima"><img src="./assets/sigil.svg" width="100%" alt="Animiertes geometrisches Siegel mit langsam rotierenden Ringen und kreisendem Lichtpunkt" /></a>
 </p>
 
 <p align="center">
@@ -103,20 +93,6 @@ readme='''<p align="center">
   <a href="https://github.com/huckrima?tab=overview#js-contribution-activity-description"><img src="./assets/activity.svg" width="32%" alt="GitHub-Aktivität öffnen" /></a>
 </p>
 
-<p align="center">
-  <img src="./assets/cipher.svg" width="100%" alt="Versteckte Nachricht: ZNEXHF — ROT13" />
-</p>
-
-<details>
-  <summary>⌘ / entschlüsseln</summary>
-
-```text
-ZNEXHF               → ROT13 → MARKUS
-4D 41 52 4B 55 53     → HEX   → MARKUS
-01001101 · 01001000   → ASCII → M · H
-```
-
-</details>
 '''
 (ROOT/'README.md').write_text(readme)
-print('Created README.md and 5 self-contained SVG assets.')
+print('Created README.md and 4 self-contained SVG assets.')

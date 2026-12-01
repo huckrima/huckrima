@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
-<title id="title">Markus · huckrima — animiertes geometrisches Siegel</title><desc id="desc">Eigenständige geometrische Illustration für Markus' GitHub-Profil.</desc>
+<title id="title">Animiertes geometrisches Siegel</title><desc id="desc">Geometrische Illustration für das persönliche GitHub-Profil.</desc>
 <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#18403f" stroke-width=".5" opacity=".55"/></pattern>
 <radialGradient id="halo"><stop stop-color="#1b6960" stop-opacity=".32"/><stop offset="1" stop-color="#071416" stop-opacity="0"/></radialGradient></defs>
 <style>text{fill:#eee9db}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fine{fill:none;stroke:#5de2d4;stroke-width:1}@keyframes spin{to{transform:rotate(360deg)}}@keyframes counter{to{transform:rotate(-360deg)}}@keyframes pulse{50%{opacity:.35}}.outer{animation:spin 180s linear infinite}.inner{animation:counter 120s linear infinite}.orbit{animation:spin 28s linear infinite}.pulse{animation:pulse 5s ease-in-out infinite}
@@ -10,13 +10,10 @@
 <ellipse cx="841" cy="315" rx="380" ry="315" fill="url(#halo)"/>
 <g fill="none" stroke="#326561" stroke-width=".8"><path d="M32 65H1168M32 559H1168"/><path d="M32 40V65H57M1143 65H1168V40M32 584V559H57M1143 559H1168V584" stroke="#5de2d4"/></g>
 <g transform="translate(53 39)" fill="none" stroke="#eee9db"><path d="M0-14L14 0L0 14L-14 0Z"/><circle r="9"/><path d="M0-19V19M-19 0H19" stroke="#5de2d4"/></g>
-<text x="80" y="44" class="mono" font-size="12" letter-spacing="3">HUCKRIMA</text>
 <text x="1147" y="44" text-anchor="end" class="mono" font-size="10" letter-spacing="2" opacity=".55">GITHUB / PERSONAL</text>
-<text x="65" y="167" class="mono" font-size="12" letter-spacing="3" opacity=".6">@huckrima</text>
 <path d="M65 190H112" stroke="#d2ab6f" stroke-width="2"/>
-<text x="55" y="300" font-family="Georgia,Times New Roman,serif" font-size="100" letter-spacing="4">MARKUS<tspan fill="#5de2d4">.</tspan></text>
+<text x="55" y="300" font-family="Georgia,Times New Roman,serif" font-size="96" letter-spacing="2">huckrima<tspan fill="#5de2d4">.</tspan></text>
 <g transform="translate(68 347)" fill="none" stroke="#5de2d4" stroke-width="1" opacity=".6"><path d="M0 12L12 0L24 12L12 24ZM47 0L61 24H33ZM85 0V24M73 12H97"/><circle cx="128" cy="12" r="12"/><path d="M116 12H140M128 0V24"/><path d="M164 0L180 12L164 24L148 12Z"/><circle cx="164" cy="12" r="5"/></g>
-<text x="65" y="466" class="mono" font-size="11" fill="#d2ab6f" letter-spacing="3">4D 41 52 4B 55 53</text>
 <path d="M65 490H440" stroke="#326561" stroke-width=".7"/>
 <g transform="translate(841 312)" fill="none" stroke-width=".8">
  <circle r="263" stroke="#5de2d4" stroke-dasharray="1 6" opacity=".65"/>
@@ -31,6 +28,5 @@
  <g class="orbit"><circle cx="263" r="4" fill="#5de2d4" stroke="none"/><circle cy="-185" r="3" fill="#d2ab6f" stroke="none"/></g>
  <g transform="translate(0.00 -209.00)"><circle r="26" fill="#071416" stroke="#d2ab6f" stroke-width=".9"/><g fill="none" stroke="#eee9db" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 0a12 12 0 1 0 16-16A15 15 0 1 1-12 0Z"/></g></g><g transform="translate(181.00 -104.50)"><circle r="26" fill="#071416" stroke="#d2ab6f" stroke-width=".9"/><g fill="none" stroke="#eee9db" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle r="10"/><path d="M-10-20Q0-8 10-20M0 10V25M-7 19H7"/></g></g><g transform="translate(181.00 104.50)"><circle r="26" fill="#071416" stroke="#d2ab6f" stroke-width=".9"/><g fill="none" stroke="#eee9db" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M-18 0C-18-18 0-18 0 0S18 18 18 0S0-18 0 0S-18 18-18 0Z"/></g></g><g transform="translate(0.00 209.00)"><circle r="26" fill="#071416" stroke="#d2ab6f" stroke-width=".9"/><g fill="none" stroke="#eee9db" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M0-22V22M-15-9V0Q-15 15 0 15Q15 15 15 0V-9M-6 16L0 23L6 16"/></g></g><g transform="translate(-181.00 104.50)"><circle r="26" fill="#071416" stroke="#d2ab6f" stroke-width=".9"/><g fill="none" stroke="#eee9db" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M-15-13H15L0 15ZM-13 3H13"/></g></g><g transform="translate(-181.00 -104.50)"><circle r="26" fill="#071416" stroke="#d2ab6f" stroke-width=".9"/><g fill="none" stroke="#eee9db" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M0-22V22M-13-14Q-13 8 0 8Q13 8 13-14M-6 22H6"/></g></g>
 </g>
-<text x="53" y="593" class="mono" font-size="10" letter-spacing="2" opacity=".45">01001101 · 01001000</text>
 <g transform="translate(1087 588)" stroke="#5de2d4" stroke-width="2" opacity=".6"><path d="M0-3V3M6-7V7M12-11V11M18-5V5M24-8V8M30-2V2"/></g>
 </svg>

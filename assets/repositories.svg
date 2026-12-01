@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="176" viewBox="0 0 380 176" role="img" aria-labelledby="title desc">
-<title id="title">REPOSITORIES</title><desc id="desc">Eigenständige geometrische Illustration für Markus' GitHub-Profil.</desc>
+<title id="title">REPOSITORIES</title><desc id="desc">Geometrische Illustration für das persönliche GitHub-Profil.</desc>
 <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#18403f" stroke-width=".5" opacity=".55"/></pattern>
 <radialGradient id="halo"><stop stop-color="#1b6960" stop-opacity=".32"/><stop offset="1" stop-color="#071416" stop-opacity="0"/></radialGradient></defs>
 <style>text{fill:#eee9db}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.fine{fill:none;stroke:#5de2d4;stroke-width:1}

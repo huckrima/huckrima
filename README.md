@@ -1,65 +1,24 @@
-<h1 align="center">Hi, ich bin Markus 👋</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=520&lines=Web+Designer+%7C+Frontend+Developer;Ich+baue+schnelle%2C+responsive+Websites;Design+trifft+Code+%F0%9F%8E%A8%E2%9E%A1%EF%B8%8F%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="./assets/sigil.svg" width="100%" alt="Markus · @huckrima — leuchtendes geometrisches Siegel mit langsam rotierenden Ringen und kreisendem Lichtpunkt" />
 </p>
 
 <p align="center">
-  <a href="https://markus-huckriede.github.io/Portfolio-Website/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-ansehen-6C63FF?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/markus-huckriede-674415251/"><img src="https://img.shields.io/badge/%F0%9F%92%BC_LinkedIn-vernetzen-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:markus.huckriede@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_E--Mail-schreiben-EA4335?style=for-the-badge" alt="E-Mail" /></a>
+  <a href="https://github.com/huckrima?tab=repositories"><img src="./assets/repositories.svg" width="32%" alt="Repositories öffnen" /></a>
+  <a href="https://github.com/huckrima?tab=stars"><img src="./assets/stars.svg" width="32%" alt="GitHub Stars öffnen" /></a>
+  <a href="https://github.com/huckrima?tab=overview#year-list-container"><img src="./assets/activity.svg" width="32%" alt="GitHub-Aktivität öffnen" /></a>
 </p>
 
----
-
-## 🙋‍♂️ Über mich
-
-Ich bin Web Designer und verbinde Gestaltung mit sauberem Code. Meine Websites sollen gut aussehen, schnell laden und auf jedem Gerät funktionieren.
-Ich habe das **Masterschool-Bootcamp** abgeschlossen und baue seitdem an eigenen Projekten.
-
-## 🛠️ Mein Tech-Stack
-
-**Frontend & Design**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs,vite,figma" alt="Frontend-Stack" />
+<p align="center">
+  <img src="./assets/cipher.svg" width="100%" alt="Versteckte Nachricht: ZNEXHF — ROT13" />
 </p>
 
-**Mobile**
+<details>
+  <summary>⌘ / entschlüsseln</summary>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile-Stack" />
-</p>
+```text
+ZNEXHF               → ROT13 → MARKUS
+4D 41 52 4B 55 53     → HEX   → MARKUS
+01001101 · 01001000   → ASCII → M · H
+```
 
-**Backend & Datenbanken**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,py,flask,mysql,sqlite" alt="Backend-Stack" />
-</p>
-
-**Tools & Deployment**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,postman,cloudflare" alt="Tools" />
-</p>
-
-## 🚀 Ausgewählte Projekte
-
-| Projekt | Beschreibung | Tech |
-|---|---|---|
-| [**Portfolio-Website**](https://markus-huckriede.github.io/Portfolio-Website/) | Meine persönliche Seite mit Projekten und Kontakt | HTML, CSS, JS |
-| [**Digital Nomad Maps**](https://www.digital-nomad-maps.de) | Länder- und Visa-Infos für digitale Nomaden | React, Node.js, MySQL |
-
-## 🤝 Let's Connect
-
-Du hast ein Projekt, eine Idee oder eine offene Stelle? Schreib mir einfach über das [Portfolio](https://markus-huckriede.github.io/Portfolio-Website/), [LinkedIn](https://www.linkedin.com/in/markus-huckriede-674415251/) oder per [E-Mail](mailto:markus.huckriede@gmail.com).
-
----
-
-## 💡 Empfehlungen
-
-<sub>*Werbung / Affiliate-Links:* Die folgenden Links sind Empfehlungslinks. Wenn du darüber bestellst oder buchst, bekommst du einen Rabatt und ich ggf. eine Provision. 
-Ich empfehle nur, was ich selbst genutzt habe.</sub>
-
-- 🌐 **[Hostinger](https://www.hostinger.com/de?REFERRALCODE=T9SMARKUSWZ0)**: Webhosting, das ich nutze *(Werbung)*
-- 🎓 **[Masterschool](https://referral.masterschool.com/uGBHX0tk)**: Das Bootcamp, über das ich in die Tech-Welt eingestiegen bin *(Werbung)*
+</details>
